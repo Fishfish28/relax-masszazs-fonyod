@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-brand-beige: #FCFAF7;
+  --color-brand-sage: #4E695D;
+  --color-brand-forest: #22372E;
+  --color-brand-gold: #C2A578;
+  --color-brand-terracotta: #B97A62;
+}
+
+/* Base style overrides if any */
+body {
+  font-family: var(--font-sans);
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}

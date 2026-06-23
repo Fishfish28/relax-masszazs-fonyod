@@ -1,0 +1,6 @@
+{
+  "name": "Relax Masszázs Fonyód",
+  "description": "Vállalkozói weboldal Relax Masszázs Szalon és Kinesio tape terápia, Fonyód számára. Letisztult, bizalomépítő, prémium bemutatkozó oldal telefonhívás és kapcsolatfelvétel ösztönzésére.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
